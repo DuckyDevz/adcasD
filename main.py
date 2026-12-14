@@ -1,8 +1,4 @@
-def greet():
-    print("Hello, World!")
+def ark():
+    print("hop on ark")
 
-def calculate(a, b):
-    return a + b
-
-greet()
-print(calculate(5, 10))
+ark()
